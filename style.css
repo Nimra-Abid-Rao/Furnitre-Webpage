@@ -1,0 +1,264 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+body{
+font-family:Arial,sans-serif;
+background-color:#f8f3ec;
+color:#2d2420;
+}
+header{
+background-color:#3e2723;
+padding:20px 8%;
+}
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+.logo{
+color:white;
+font-size:24px;
+}
+.logo span{
+color:#d7c3a3;
+}
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+nav ul li a{
+color:white;
+text-decoration:none;
+font-size:16px;
+}
+nav ul li a:hover{
+color:#d7c3a3;
+}
+@media screen and (max-width:768px){
+header{
+padding:15px 5%;
+}
+nav{
+flex-direction:column;
+gap:20px;
+}
+.logo{
+font-size:20px;
+}
+nav ul{
+gap:15px;
+flex-wrap:wrap;
+justify-content:center;
+}
+nav ul li a{
+font-size:14px;
+}
+.hero{
+height:500px;
+padding:0 6%;
+text-align:center;
+justify-content:center;
+}
+.hero-content{
+max-width:100%;
+}
+.small-heading{
+font-size:12px;
+letter-spacing:2px;
+}
+.hero h2{
+font-size:38px;
+}
+.hero p{
+font-size:16px;
+}
+.cards{
+grid-template-columns:1fr;
+gap:25px;
+}
+.card{
+max-width:450px;
+width:100%;
+margin:auto;
+}
+.card img{
+height:250px;
+}
+#collection{
+padding:60px 6%;
+}
+#collection h2,#about h2,#contact h2{
+font-size:30px;
+}
+.about{
+padding:60px 8%;
+}
+#contact{
+padding:60px 6%;
+}
+.map{
+width:100%;
+margin-top:35px;
+}
+.map iframe{
+height:300px;
+}
+footer{
+padding:35px 15px;
+}
+}
+@media screen and (max-width:480px){}
+nav ul{
+gap:10px;
+}
+nav ul li a{
+font-size:13px;
+}
+.hero{
+height:450px;
+}
+.hero h2{
+font-size:32px;
+}
+.hero p{
+font-size:15px;
+}
+.btn{
+padding:12px 22px;
+}
+.card img{
+height:220px;
+}
+
+.hero{
+height:700px;
+background-image:linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),url("furniture.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+padding-left:8%;
+}
+.hero-content{
+color:white;
+max-width:600px;
+}
+.small-heading{
+letter-spacing:3px;
+margin-bottom:15px;
+}
+.hero h2{
+font-size:55px;
+margin-bottom:20px;
+}
+.hero p{
+font-size:18px;
+line-height:1.6;
+}
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:13px 28px;
+background-color:#795548;
+color:white;
+text-decoration:none;
+border-radius:4px;
+}
+.btn:hover{
+background-color:#5d4037;
+}
+#collection{
+padding:80px 8%;
+text-align:center;
+}
+#collection h2,#about h2,#contact h2{
+font-size:38px;
+margin-bottom:15px;
+}
+.section-text{
+margin-bottom:40px;
+}
+.cards{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+}
+.card{
+background-color:white;
+padding-bottom:20px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+.card h3{
+margin-top:15px;
+font-size:22px;
+}
+.card p{
+margin-top:8px;
+}
+.about{
+padding:80px 15%;
+background-color:#e8dccb;
+text-align:center;
+}
+.about p{
+max-width:700px;
+margin:15px auto;
+line-height:1.7;
+}
+.whatsapp-btn{
+display:inline-block;
+margin-top:15px;
+padding:13px 28px;
+background-color:#25D366;
+color:white;
+text-decoration:none;
+border-radius:4px;
+font-size:16px;
+transition:0.3s;
+}
+.whatsapp-btn:hover{
+background-color:#128C7E;
+transform:translateY(-2px);
+}
+#contact{
+padding:80px 8%;
+text-align:center;
+}
+#contact p{
+margin:15px 0;
+line-height:1.7;
+}
+#contact a{
+color:#4c2317;
+}
+.map{
+width:90%;
+max-width:1000px;
+margin:50px auto 0;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 5px 20px rgba(0,0,0,0.15);
+}
+.map iframe{
+display:block;
+width:100%;
+height:400px;
+}
+footer{
+background-color:#3e2723;
+color:white;
+text-align:center;
+padding:40px 20px;
+}
+footer p{
+margin-top:12px;
+color:#d7c3a3;
+}
